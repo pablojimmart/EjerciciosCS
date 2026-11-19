@@ -1,6 +1,5 @@
 public static class Ejercicio2_Delegados
 {
-    // Delegados usados en los ejercicios
     delegate int Operacion(int a, int b);
     delegate int Operar(int a, int b);
     delegate int OperarArray(int[] valores);
@@ -8,7 +7,6 @@ public static class Ejercicio2_Delegados
     delegate int OperacionCallback(int a, int b);
     delegate double Calculo(double numero);
 
-    // Punto de entrada: llamar a este método desde el Main
     public static void Ejecutar()
     {
         Ej1();
@@ -23,7 +21,6 @@ public static class Ejercicio2_Delegados
         Ej10();
     }
 
-    // Métodos básicos compartidos por varios ejercicios
     static int Sumar(int a, int b)
     {
         return a + b;
@@ -48,7 +45,7 @@ public static class Ejercicio2_Delegados
         return a / b;
     }
 
-    // ej1: delegado básico
+    // ej1
     static void Ej1()
     {
         Console.WriteLine("--- Ejercicio 1: Delegado básico ---");
@@ -56,7 +53,7 @@ public static class Ejercicio2_Delegados
         Console.WriteLine($"Sumar(8, 3) = {operacion(8, 3)}");
     }
 
-    // ej2: múltiples métodos
+    // ej2
     static void Ej2()
     {
         Console.WriteLine("--- Ejercicio 2: Múltiples métodos ---");
@@ -66,7 +63,7 @@ public static class Ejercicio2_Delegados
         Console.WriteLine($"Restar(8, 3) = {resta(8, 3)}");
     }
 
-    // ej3: multicast delegates
+    // ej3
     static void Ej3()
     {
         Console.WriteLine("--- Ejercicio 3: Multicast ---");
@@ -74,15 +71,13 @@ public static class Ejercicio2_Delegados
         operacion += Restar;
         operacion += Multiplicar;
 
-        // Con multicast, invocar el delegado directamente solo devuelve el resultado
-        // del último método, por eso se recorre la lista de invocación.
         foreach (Operacion op in operacion.GetInvocationList())
         {
             Console.WriteLine($"{op.Method.Name}(8, 3) = {op(8, 3)}");
         }
     }
 
-    // ej4: división y control de la división por cero
+    // ej4
     static void Ej4()
     {
         Console.WriteLine("--- Ejercicio 4: División por cero ---");
@@ -109,7 +104,7 @@ public static class Ejercicio2_Delegados
         }
     }
 
-    // ej5: método que recibe un delegado y dos enteros
+    // ej5
     static void EjecutarEImprimir(Operacion operacion, int a, int b)
     {
         Console.WriteLine($"{operacion.Method.Name}({a}, {b}) = {operacion(a, b)}");
@@ -123,7 +118,7 @@ public static class Ejercicio2_Delegados
         EjecutarEImprimir(Multiplicar, 10, 4);
     }
 
-    // ej6: delegados y nombres
+    // ej6
     static int Suma(int a, int b)
     {
         return a + b;
@@ -152,7 +147,7 @@ public static class Ejercicio2_Delegados
         }
     }
 
-    // ej7: delegados y arrays (se descarta Restar)
+    // ej7
     static int SumaArray(int[] valores)
     {
         int total = 0;
@@ -187,7 +182,7 @@ public static class Ejercicio2_Delegados
         }
     }
 
-    // ej8: transformar un número con varios métodos
+    // ej8
     static int Doblar(int numero)
     {
         return numero * 2;
@@ -218,7 +213,7 @@ public static class Ejercicio2_Delegados
         }
     }
 
-    // ej9: funciones de callback
+    // ej9
     static int EjecutarOperacion(OperacionCallback callback, int a, int b)
     {
         return callback(a, b);
@@ -232,7 +227,7 @@ public static class Ejercicio2_Delegados
         Console.WriteLine($"Multiplicar(9, 4) = {EjecutarOperacion(Multiplicar, 9, 4)}");
     }
 
-    // ej10: manejo de errores
+    // ej10
     static double RaizCuadrada(double numero)
     {
         if (numero < 0)
