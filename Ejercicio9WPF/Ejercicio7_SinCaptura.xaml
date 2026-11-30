@@ -1,0 +1,10 @@
+<Window x:Class="Ejercicio9WPF.Ejercicio7_SinCaptura"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Ejercicio 7 - Sin capturar excepción" Height="200" Width="400">
+    <Grid>
+        <Button Content="Provocar excepción" Width="200" Height="40"
+                HorizontalAlignment="Center" VerticalAlignment="Center"
+                Click="Boton_Click"/>
+    </Grid>
+</Window>

@@ -1,0 +1,22 @@
+<Window x:Class="Ejercicio9WPF.Ejercicio8"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Ejercicio 8" Height="200" Width="450">
+    <TextBlock Margin="15" TextWrapping="Wrap" FontSize="14">
+        <!-- Span: formato común (azul y tamaño 20) para varios Run y un Hyperlink -->
+        <Span Foreground="Blue" FontSize="20">
+            <Run Text="Este es un "/>
+            <Run Text="ejemplo" Foreground="Red"/>
+            <Run Text=" de cómo "/>
+            <Run Text="Span" Foreground="Green" FontWeight="Bold"/>
+            <Run Text=" permite incluir diferentes elementos, como un "/>
+            <Hyperlink NavigateUri="https://learn.microsoft.com/es-es/dotnet/desktop/wpf/"
+                       RequestNavigate="Hyperlink_RequestNavigate">enlace</Hyperlink>
+            <Run Text="."/>
+        </Span>
+        <LineBreak/>
+        <!-- Run fuera del Span: su estilo solo afecta a su propio texto -->
+        <Run Text="Run" Foreground="Purple" FontStyle="Italic"/>
+        <Run Text=" solo aplica estilos a su propio texto."/>
+    </TextBlock>
+</Window>

@@ -1,0 +1,12 @@
+<Window x:Class="Ejercicio9WPF.Ejercicio3"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Ejercicio 3" Height="300" Width="450">
+    <!-- El StackPanel recoge el evento Click que sube (bubbling) desde el botón -->
+    <StackPanel Button.Click="StackPanel_Click"
+                HorizontalAlignment="Center"
+                VerticalAlignment="Center">
+        <Button Content="Haz clic" Width="150" Height="40"
+                Click="Boton_Click"/>
+    </StackPanel>
+</Window>

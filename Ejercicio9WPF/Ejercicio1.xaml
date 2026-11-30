@@ -1,0 +1,19 @@
+<Window x:Class="Ejercicio9WPF.Ejercicio1"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Ejercicio 1" Height="300" Width="450">
+    <Grid>
+        <Button FontWeight="Bold"
+                HorizontalAlignment="Center"
+                VerticalAlignment="Center"
+                Padding="10">
+            <Button.Content>
+                <WrapPanel>
+                    <TextBlock Text="Texto verde " Foreground="Green"/>
+                    <TextBlock Text="Texto azul " Foreground="Blue"/>
+                    <TextBlock Text="Texto sin formato"/>
+                </WrapPanel>
+            </Button.Content>
+        </Button>
+    </Grid>
+</Window>

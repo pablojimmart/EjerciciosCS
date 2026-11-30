@@ -1,0 +1,14 @@
+<Window x:Class="Ejercicio9WPF.Ejercicio4"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Ejercicio 4" Height="250" Width="350">
+    <TextBlock Margin="10" Foreground="Red" TextWrapping="Wrap">
+        Este texto es rojo y se ajusta al ancho de la ventana para que no aparezca cortado.
+        <LineBreak/>
+        <Run Foreground="Blue">Esta línea está en azul,</Run>
+        <LineBreak/>
+        <Run Foreground="Green">esta otra en verde</Run>
+        <LineBreak/>
+        y aquí hay una palabra en <Bold>negrita</Bold>.
+    </TextBlock>
+</Window>
