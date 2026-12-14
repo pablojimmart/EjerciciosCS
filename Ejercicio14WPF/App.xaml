@@ -1,0 +1,7 @@
+<Application x:Class="Cinekistan.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             StartupUri="Ejercicio14.xaml">
+    <Application.Resources>
+    </Application.Resources>
+</Application>
